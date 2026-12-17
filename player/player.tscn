@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b58v2n403ktio"]
+
+[ext_resource type="Script" uid="uid://crv5nycn4nleh" path="res://player/player.gd" id="1_oul6g"]
+[ext_resource type="Texture2D" uid="uid://4tholhud0eu6" path="res://santabird.png" id="2_rkbax"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2a8ig"]
+radius = 21.023796
+
+[node name="Player" type="CharacterBody2D" unique_id=275588241]
+script = ExtResource("1_oul6g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=330724260]
+position = Vector2(1, 7)
+shape = SubResource("CircleShape2D_2a8ig")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=666489998]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=491233270]
+texture = ExtResource("2_rkbax")
